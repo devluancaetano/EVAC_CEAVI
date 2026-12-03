@@ -1,0 +1,5 @@
+# Vissim/Viswalk generated output
+*.err
+*.bak
+*.results/
+*.lock
